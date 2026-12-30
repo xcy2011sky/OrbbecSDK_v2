@@ -1,7 +1,7 @@
 [
   {
-    "timestamp": "2026-12-29T18:04:16.461643+00:00",
-    "workflow": "Nightly Regression",
+    "timestamp": "2026-12-30T16:10:49.923959+00:00",
+    "workflow": "PR Gate",
     "total_cases": 1,
     "passed_cases": 0,
     "failed_cases": 1,
